@@ -1,6 +1,5 @@
 <img width="246" height="127" alt="image13" src="https://github.com/user-attachments/assets/588f586a-a1e7-4dda-8151-e38a9b0ab705" />
 <img width="160" height="160" alt="image14" src="https://github.com/user-attachments/assets/874fe959-6b98-4bda-b122-1a5681c72ef2" />
-<img width="530" height="317" alt="image15" src="https://github.com/user-attachments/assets/8bf853f6-6398-407f-aa94-b79c0518d1dc" />
 <img width="522" height="344" alt="image16" src="https://github.com/user-attachments/assets/baf62736-7de3-471f-a78f-271370c8413e" />
 <img width="160" height="160" alt="image17" src="https://github.com/user-attachments/assets/9cc8395c-fb03-436d-8a1d-33cea7668d42" />
 <img width="160" height="160" alt="image18" src="https://github.com/user-attachments/assets/74ecc15c-935f-4037-aa96-78a9a6cbe419" />
