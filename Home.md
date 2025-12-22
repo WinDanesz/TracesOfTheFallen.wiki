@@ -1,4 +1,4 @@
-Welcome to the TracesOfTheFallen wiki!
+Welcome to the Traces Of The Fallen wiki!
 
 ## Mobs
 
@@ -8,6 +8,10 @@ Welcome to the TracesOfTheFallen wiki!
 
 ## Effects
 
-## Mechhanics
+- [[Bliss]]
 
-- [Haunting](Haunting)
+## Mechanics
+
+- [[Haunting]
+- [[Goblin Commanding]]
+- [[Ambushes]]
