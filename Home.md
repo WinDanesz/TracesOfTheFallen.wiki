@@ -10,4 +10,4 @@ Welcome to the TracesOfTheFallen wiki!
 
 ## Mechhanics
 
-- [Haunting]
+- [Haunting]()
