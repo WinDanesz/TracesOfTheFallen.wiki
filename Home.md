@@ -9,9 +9,11 @@ Welcome to the Traces of the Fallen wiki!
 * [[Grave Marker]]
 * [[Stone Circle]]
 
+## Effects
+* [[Bliss]]
+
 ## Mechanics
 * [[Haunting]]
-* [[Bliss]]
 * [[Ambush]]
 * [[Goblin Commanding]]
 
