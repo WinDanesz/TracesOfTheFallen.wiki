@@ -1,7 +1,7 @@
 Welcome to the Traces of the Fallen wiki!
 
 ## Traces
-* [Lost Cargo](./Lost-Cargo.md)
+* [[Lost Cargo]]
 * [Lost Crate of Potions](./Lost-Crate-of-Potions.md)
 * [Abandoned Tent](./Abandoned-Tent.md)
 * [Bush Crate](./Bush-Crate.md)
