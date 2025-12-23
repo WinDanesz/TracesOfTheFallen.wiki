@@ -1,0 +1,7 @@
+![Goblin Commanding](https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image50.png)
+
+When using a [Goblin Totem](./Goblin-Totem.md), it will emit a soundwave and work on both the main and off hand, while consuming durability. [Goblins](./Goblin.md) can be commanded with the totem; that is, when there is three or less... Any more, and goblins might be more inclined to overthrowing you. 
+
+*   **<3 Goblins:** Will fight for the player and actively follow them.
+*   **4-5 Goblins:** Will act neutral towards the player
+*   **>6 Goblins:** Will just ignore the totem and attack the player for it. They might fight over who gets to keep the *precious* item.
