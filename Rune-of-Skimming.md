@@ -1,3 +1,7 @@
-The Rune of Skimming is a uniquely valuable loot that can be obtained from [[Lost Corpse (Skeleton)]]s.
+The Rune of Skimming is a unique item used to activate [[Stone Circle]]s.
 
-It is used to activate [[Stone Circles]].
+## Obtaining
+The Rune of Skimming can be obtained from [[Lost Corpse (Skeleton)]]s.
+
+## Usage
+The Rune of Skimming is used to activate a [[Stone Circle]].

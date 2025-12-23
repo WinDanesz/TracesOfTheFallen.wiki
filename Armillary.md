@@ -1,6 +1,11 @@
-![Armillary](https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image28.png)
-![Armillary](https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image31.png)
+<img src="https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image28.png" width="200">
 
-Tells the moonphase and day number in-world. Has a useful secondary use related to the mod.
+An Armillary is a unique item that tells the total world time in days and current moon phase.
 
-If the player's [[Haunting]] level is at least 50%, right clicking the armillary also tells an ominous message.
+## Obtaining
+Armillaries can be found as loot in [[Lost Cargo]].
+
+## Usage
+When placed, an Armillary tells the current moonphase and day number.
+
+It has a secondary use related to the [[Haunting]] mechanic: if a player's Haunting level is high enough, right clicking the armillary will display an ominous message.

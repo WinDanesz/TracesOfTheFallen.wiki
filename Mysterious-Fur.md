@@ -1,3 +1,12 @@
-![Mysterious Fur](https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image9.png)
+<img src='https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image9.png' width='200'>
 
-Use in **snowy** biomes to get a buff. Or obtain leather from it.
+Mysterious Fur is a unique item that provides a buff in snowy biomes.
+
+## Obtaining
+Mysterious Fur can be found as unique loot in various [[Traces]].
+
+## Usage
+Mysterious Fur has two uses:
+
+*   When used in a snowy biome, it provides a temporary buff to the player.
+*   It can be crafted into leather.

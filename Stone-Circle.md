@@ -1,5 +1,9 @@
-![Stone Circle](https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image30.png)
+<img src='https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image30.png' width='300'>
 
-An ancient stone circle, indestructible. It can be activated with a Rune of Skimming.
+A Stone Circle is an indestructible structure that can be found randomly in the world. It can be used for teleportation.
 
-A stone circle always has a predefined pair somewhere in the world, allowing bidirectional travel between the two points. This is usually within a few hundreds or thousands of blocks within the same dimension.
+## Generation
+Stone Circles can be found on the surface in most biomes. Each stone circle has a paired circle somewhere in the world, usually within a few hundreds or thousands of blocks in the same dimension.
+
+## Usage
+A Stone Circle can be activated with a [[Rune of Skimming]]. Once activated, it allows bidirectional travel between the two paired circles.
