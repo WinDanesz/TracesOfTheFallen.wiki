@@ -12,12 +12,12 @@ Lost Cargo can be found on the surface in most biomes.
 Breaking open the cargo will drop at least one of the following tables, along with a chance for the other two bonus tables:
 
 * **Standard Supplies (Common):** Basic survival gear, everyday materials, and occasional tools or pottery.
-* **Bountiful Supplies (Uncommon):** Larger caches of higher-tier provisions, crafting kits, and decorative goods.
+* **Bountiful Supplies (Uncommon):** Larger caches of higher-tier provisions, repairing kits, and decorative goods.
 * **Unique Paintings (Uncommon):** Decorative artwork exclusive to the mod.
 * **Navigator's Supplies (Rare):** Exploration and astronomical instruments.
 * **Curios Supplies (Rare):** Unusual relics, incense burners, and specialized artifacts.
 * **Tallies ($\color{#DAA520}{\textsf{Uncommon Bonus}}$):** Occasionally appears alongside the main cargo.
-* **Macabre Curios ($\color{#DAA520}{\textsf{Very Rare Bonus}}$):** Rarely spawns as an extra artifact.
+* **Macabre Curios ($\color{#DAA520}{\textsf{Very Rare Bonus}}$):** Rarely spawns an extra artifact.
 
 *(Having the Luck effect improves the chances of receiving uncommon and rare supply bundles. It also increases the chances for bonus tables)*
 
