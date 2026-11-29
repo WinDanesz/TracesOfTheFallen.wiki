@@ -13,7 +13,7 @@ Abandoned Tents can be found on the surface in most biomes.
 Breaking down an Abandoned Tent yields salvaged building materials, with rarer variants containing exclusive artifacts and tallies:
 
 * **Tent Materials (Common):** Salvaged sticks, oak logs, and light gray wool from the tent structure itself.
-* **[[Tally Collector|Tallies]] ( $\color{#DAA520}{\textsf{Uncommon Bonus}}$ ):** Occasionally found in the rarer tent variations.
+* **[[Tallies|Tally Collector]] ( $\color{#DAA520}{\textsf{Uncommon Bonus}}$ ):** Occasionally found in the rarer tent variations.
 * **Goblin Totem (Guaranteed in Goblin Variant):** Always drops from the goblin-themed tent variation.
 * **Ward of Blades ( $\color{#DAA520}{\textsf{Very Rare Bonus}}$ ):** Rarely found in the standard loot-bearing tent variation.
 
