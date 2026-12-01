@@ -9,8 +9,9 @@ An **Armillary** is a unique item that tells the total world time in days and cu
 
 ## Obtaining
 
-### Lost Cargo
-Armillaries can be found as loot in [[Lost Cargo]] (specifically within the Navigator's Supplies pool).
+Armillaries can be found as loot in:
+* **[[Lost Cargo]]** (within the Navigator's Supplies pool)
+* **[[Stone Chest|Rich Stone Chests]]** (within the curios pool)
 
 ## Usage
 
