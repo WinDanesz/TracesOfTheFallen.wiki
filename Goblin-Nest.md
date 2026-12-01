@@ -1,13 +1,13 @@
 <img width="544" height="480" alt="image" src="https://github.com/user-attachments/assets/675b4700-8dee-456b-909f-57079d7e243b" />
 
-**Goblin Nests** are solid, block-like burrow entrances inhabited by [[goblins]]. They must be broken apart to stop goblins from pouring out to defend their lair.
+**Goblin Nests** are solid, block-like burrow entrances inhabited by [[goblins|Goblins]]. They must be broken apart to stop goblins from pouring out to defend their lair.
 
 ## Spawning
 
 Goblin Nests generate naturally inside:
 * **[[Goblin Caverns|Goblin Cavern]]** (arranged around the main chamber floor)
 * **[[Goblin Warrens|Goblin Warren]]** (inside the central Hall)
-* **[[The Catacombs|Catacombs]]** (inside goblin-occupied rooms)
+* **[[Ancient Vaults|Ancient Vault]]** (inside goblin-occupied rooms)
 
 ## Behavior
 

@@ -2,7 +2,7 @@
 
 Bliss is a new effect that provides regeneration. It can be obtained by performing certain actions:
 
-*   Placing flowers on [[grave markers]]
+*   Placing flowers on [[grave markers|Grave Marker]]
 *   Reading [[Bundle of Lost Letters]]
 *   Burying a [[Lost Corpse (Skeleton)]]
 

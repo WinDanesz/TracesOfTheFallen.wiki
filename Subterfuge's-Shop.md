@@ -41,7 +41,7 @@ Subterfuge's default trade pool consists of the following items, paid for in [[T
 | [[Wrought Caged Lamp]] | 1 | 8 | Rare |
 | [[Bone Rattle]] | 1 | 10 | Rare |
 | [[Silk Spindle]] | 1 | 10 | Rare |
-| [[Incense Burner Gold]] | 1 | 12 | Rare |
+| [[Gold Incense Burner|Incense Burner]] | 1 | 12 | Rare |
 | [[Subterfuge's (Painting)]] | 1 | 14 | Rare |
 | [[Rune of Skimming]] | 1 | 16 | Rare |
 | [[Old World Tinkers Kit]] | 1 | 18 | Rare |

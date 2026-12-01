@@ -3,7 +3,7 @@
 Mysterious Fur is a unique item that provides a buff in snowy biomes.
 
 ## Obtaining
-Mysterious Fur can be found as unique loot in various [[Traces]].
+Mysterious Fur can be found as unique loot in various [[Traces|Home]].
 
 ## Usage
 Mysterious Fur has two uses:

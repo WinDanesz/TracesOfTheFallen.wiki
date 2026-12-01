@@ -7,7 +7,7 @@ A **Stone Chest** is a storage container block that generates in underground dun
 ## Generation
 
 Stone Chests generate inside underground structures across the Overworld, including:
-* **The Catacombs** (multipart dungeons)
+* **[[Ancient Vaults|Ancient Vault]]** (multipart dungeons)
 * **[[Goblin Warrens|Goblin Warren]]** (specifically inside the vault room alongside a [[Goblin Brute]] and a [[Goblin Totem]])
 
 ## Mechanics
@@ -28,9 +28,9 @@ Stone Chests that generate closed hold higher-tier provisions, enchanted gear, a
 
 * **Rich Supplies (Guaranteed):** Larger caches of food, metals, redstone, lapis lazuli, books, [[Pemmican]], [[Silk Rope]], [[Incense]], [[Spirited Away Tea Leaves]], [[Mysterious Fur]], [[Bundles of Lost Letters|Bundle of Lost Letters]], [[Zap Charges|Zap Charge]], and [[Wrought Bombs|Wrought Bomb]].
 * **Rich Treasures ( $\color{#DAA520}{\textsf{Common Bonus}}$ ):** Frequently contains diamonds, emeralds, enchanted books, enchanted iron gear, [[Old World Tinkers Kit]], [[Forbidden Ivory]], [[Goblin Totem]], or [[Veiled Mask]].
-* **Rich Curios ( $\color{#DAA520}{\textsf{Uncommon Bonus}}$ ):** Occasionally awards specialized instruments and decorative relics, including [[Armillary]], [[Dioptra]], [[Telescope]], [[Censer]], [[Incense Burner Gold]], [[Incense Burner Green]], [[Incense Burner White]], [[Idol Vessel]], [[Ancestral Sifter Golden]], [[Ancestral Sifter Red]], [[Balance]], [[Desk Bell]], [[Porcelain Cup]], or [[Porcelain Pot]].
+* **Rich Curios ( $\color{#DAA520}{\textsf{Uncommon Bonus}}$ ):** Occasionally awards specialized instruments and decorative relics, including [[Armillary]], [[Dioptra]], [[Telescope]], [[Censer]], [[Gold Incense Burner|Incense Burner]], [[Green Incense Burner|Incense Burner]], [[White Incense Burner|Incense Burner]], [[Idol Vessel]], [[Golden Ancestral Sifter|Ancestral Sifter]], [[Red Ancestral Sifter|Ancestral Sifter]], [[Balance]], [[Desk Bell]], [[Porcelain Cup]], or [[Porcelain Pot]].
 * **[[Tallies|Tally Collector]] ( $\color{#DAA520}{\textsf{Uncommon Bonus}}$ ):** Frequently appears alongside the main loot.
-* **[[Arcane Skulls|Arcane Skull Maw]] ( $\color{#DAA520}{\textsf{Very Rare Bonus}}$ ):** Rarely spawns a special skull artifact (including [[Arcane Skull Maw]], [[Arcane Skull Shield]], or [[Arcane Skull Swift]]).
+* **[[Arcane Skulls]] ( $\color{#DAA520}{\textsf{Very Rare Bonus}}$ ):** Rarely spawns a special skull artifact (including [[Arcane Skull of the Maw|Arcane Skulls]], [[Arcane Skull of the Shield|Arcane Skulls]], or [[Arcane Skull of Swiftness|Arcane Skulls]]).
 
 ### Notable Exclusive Items
 * [[Pemmican]]
@@ -52,18 +52,18 @@ Stone Chests that generate closed hold higher-tier provisions, enchanted gear, a
 * [[Dioptra]]
 * [[Telescope]]
 * [[Censer]]
-* [[Incense Burner Gold]]
-* [[Incense Burner Green]]
-* [[Incense Burner White]]
+* [[Gold Incense Burner|Incense Burner]]
+* [[Green Incense Burner|Incense Burner]]
+* [[White Incense Burner|Incense Burner]]
 * [[Idol Vessel]]
-* [[Ancestral Sifter Golden]]
-* [[Ancestral Sifter Red]]
+* [[Golden Ancestral Sifter|Ancestral Sifter]]
+* [[Red Ancestral Sifter|Ancestral Sifter]]
 * [[Balance]]
 * [[Desk Bell]]
 * [[Tally Collector]]
-* [[Arcane Skull Maw]]
-* [[Arcane Skull Shield]]
-* [[Arcane Skull Swift]]
+* [[Arcane Skull of the Maw|Arcane Skulls]]
+* [[Arcane Skull of the Shield|Arcane Skulls]]
+* [[Arcane Skull of Swiftness|Arcane Skulls]]
 
 ## History
 

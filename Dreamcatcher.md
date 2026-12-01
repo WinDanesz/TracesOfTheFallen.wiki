@@ -7,7 +7,7 @@
 ## Obtaining
 
 ### Goblin Structures
-Dreamcatchers can be found hanging inside goblin-related structures, such as [[Goblin Cavern|Goblin Caverns]] and [[Goblin Warren|Goblin Warrens]].
+Dreamcatchers can be found hanging inside goblin-related structures, such as [[Goblin Caverns|Goblin Cavern]] and [[Goblin Warrens|Goblin Warren]].
 
 ## Usage
 

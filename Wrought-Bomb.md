@@ -7,7 +7,7 @@
 Wrought Bombs are uncraftable and can only be obtained in the following ways:
 
 * Carried by [[Goblin Engineers|Goblin Engineer]]. Attacking an unlit carried bomb or defusing a lit one drops it as an item or places it as a block.
-* Mined with any tool inside [[Goblin Warrens|Goblin Warren]], [[Goblin Caverns|Goblin Cavern]], and the goblin-taken room in [[Catacombs|Catacomb]].
+* Mined with any tool inside [[Goblin Warrens|Goblin Warren]], [[Goblin Caverns|Goblin Cavern]], and the goblin-taken room in the [[Ancient Vault]].
 
 ## Usage
 

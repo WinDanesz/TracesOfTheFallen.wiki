@@ -1,4 +1,4 @@
-**Goblin Caverns** are single-chamber underground structures inhabited by goblins. They serve as a smaller, simpler counterpart to [[Goblin Warrens]].
+**Goblin Caverns** are single-chamber underground structures inhabited by goblins. They serve as a smaller, simpler counterpart to [[Goblin Warrens|Goblin Warren]].
 
 ## Generation
 
@@ -6,7 +6,7 @@ Goblin Caverns generate underground in the Overworld between Y= *12*⁽¹⁾ and
 
 ## Structure
 
-A Goblin Cavern consists of a single 11-block-tall main chamber (practically identical to the central hall of [[Goblin Warrens]]) connected to winding entrance tunnels stretching 45–80 blocks outward from its wall openings, staying below Y=46 so they never break the surface. Each main tunnel can fork into up to 2 shorter side branches (12–25 blocks long) so they occasionally connect into larger natural caves.
+A Goblin Cavern consists of a single 11-block-tall main chamber (practically identical to the central hall of [[Goblin Warrens|Goblin Warren]]) connected to winding entrance tunnels stretching 45–80 blocks outward from its wall openings, staying below Y=46 so they never break the surface. Each main tunnel can fork into up to 2 shorter side branches (12–25 blocks long) so they occasionally connect into larger natural caves.
 
 Inside the main chamber, players will encounter:
 * **Garrison:** One [[Goblin Shaman]] (positioned beside a fire rune), one [[Goblin Brute]], and one [[Goblin Trapper]].
@@ -14,7 +14,7 @@ Inside the main chamber, players will encounter:
 
 ## Loot
 
-Like the main hall of [[Goblin Warrens]], Goblin Caverns do not have a dedicated treasure vault, but contains an iron block and some traces.
+Like the main hall of [[Goblin Warrens|Goblin Warren]], Goblin Caverns do not have a dedicated treasure vault, but contains an iron block and some traces.
 
 ## History
 

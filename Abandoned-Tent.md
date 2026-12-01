@@ -24,4 +24,4 @@ Breaking down an Abandoned Tent yields salvaged building materials, with rarer v
 
 ## Mechanics
 
-Nearing an Abandoned Tent can trigger an [[Ambush]] by a [[Goblin]].
+Nearing an Abandoned Tent can trigger an [[Ambush]] by a [[Goblin|Goblins]].

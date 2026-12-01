@@ -1,11 +1,75 @@
-Haunting is an invisible karma or moral system consistent in an internal haunting counter that increases with certain actions:
+**Haunting** is a hidden karma system. Every player has a haunting level from 0 to 100 that rises when they disturb the dead and falls when they treat the dead with respect. A high haunting level attracts [[Specters|Specter]] and, later, [[Specter Graspers|Specter Grasper]].
 
-*   Looting [[Lost Corpses]]
-*   Digging [[Grave Markers]]
-*   Wearing a [[Veiled Mask]]
+## Raising haunting
 
-When a player's Haunting increases, it becomes more likely that the next time they mine a corpse or grave, a [[Specter]] will appear to attack the player. When the haunting level becomes sufficiently high, especters can spawn nearby the player at random.
+| Action | Haunting |
+| :--- | :---: |
+| Breaking a [[Lost Corpse (Skeleton)]] | +3⁽¹⁾ |
+| Digging up a [[Grave Marker]] | +2⁽¹⁾ |
+| Wearing a [[Veiled Mask]] | +1 every 3 seconds⁽¹⁾ |
 
-Haunting level can be roughly estimated by ~~interacting with an **Armillary**~~ or looking at the **Lost in the Forest painting**, both obtained from [[lost cargo]].
+The first time your haunting rises above 0 you get the advancement *Haunted*.
 
-A player can atenuate their own haunting by burying exposed corpses with a shovel and placing flowers on their grave markers.
+## Lowering haunting
+
+| Action | Haunting |
+| :--- | :---: |
+| Burying an exposed [[Lost Corpse (Skeleton)]] with a shovel | -3⁽¹⁾ |
+| Placing a flower on a [[Grave Marker]] | -2⁽¹⁾ |
+| Killing a haunting mob with a golden sword, pickaxe, axe, shovel or hoe | -1⁽¹⁾ (costs the tool 5 durability) |
+| Staying near a [[Dreamcatcher]] | Slowly lowers it, faster at night, but not below 20 |
+
+Burying corpses, placing flowers and reading a [[Bundle of Lost Letters]] also give [[Bliss]].
+
+## Haunting spawns
+
+Above a haunting level of 50, a haunting mob may appear near you at random: every second there is a 1 in 20 chance, as long as no other Specter is within 30 blocks. It appears within a few blocks of you and attacks right away.
+
+| Haunting level | What appears |
+| :--- | :--- |
+| 51-84 | [[Specter]] |
+| 85-94 | [[Specter]] or [[Specter Grasper]] (50% each) |
+| 95-100 | [[Specter Grasper]] |
+
+Haunting spawns do not happen in Peaceful or in Creative mode. They also pause:
+
+* for 5 minutes after a Specter Grasper appears
+* for 10 minutes after you kill a Specter Grasper
+* for *20*⁽¹⁾ minutes after a haunting mob kills you
+* while you stand within *2*⁽¹⁾ blocks of a [[Subtorch]]
+
+## Protection
+
+* **[[Subtorch]]:** blocks haunting spawns while you stand next to it.
+* **[[Dreamcatcher]]:** slowly lowers your haunting while you are nearby.
+* **[[Serenity]]:** Specters do not target players who have Serenity. Burning [[Incense]] gives it.
+
+## Reading your haunting
+
+* The **[[Lost Woods]]** (In the Woods) painting changes at haunting levels 20, 40 and 70, and the player on it fades as haunting rises.
+* The **[[Resting Mischief]]** painting changes at haunting levels 20 and 40.
+* An **[[Armillary]]** spins uncontrollably when used by a player with a haunting level of 50 or more.
+
+## Commands
+
+Operators can read and set a player's haunting:
+
+* `/gethauntingprogress <player>`
+* `/sethauntingprogress <player> <progress>`
+
+## History
+
+| Version | Changes |
+| :--- | :--- |
+| **1.0.0** | Added Haunting. |
+| **1.1.0** | Added Specter Graspers, the spawn pauses, golden-tool kills, the Subtorch and the Dreamcatcher. |
+
+## Related Pages
+
+* [[Specter]]
+* [[Specter Grasper]]
+* [[Bliss]]
+* [[Subtorch]]
+* [[Dreamcatcher]]
+
+1. ↑ Features and stats are configurable.
