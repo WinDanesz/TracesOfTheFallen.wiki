@@ -1,4 +1,4 @@
-"Resting Mischief" is a unique painting.
+"Resting Mischief" is a unique painting depicting a sleepy [[Sidhe]].
 
 ## Obtaining
 
