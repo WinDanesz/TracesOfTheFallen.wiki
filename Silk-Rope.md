@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/0881ab44-d28a-438e-9710-c400e87e6b7c" />
+
 **Silk Rope** is a strong rope spun from silk.
 
 ## Obtaining
