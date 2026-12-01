@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/719d0fb2-9a4c-4078-8b79-c2fa01db9f4a" />
+
 The Rune of Skimming is a unique item used to activate [[Stone Circle]]s.
 
 ## Obtaining
