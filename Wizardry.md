@@ -1,3 +1,7 @@
+
+<img width="320" height="480" alt="image" src="https://github.com/user-attachments/assets/5544516b-6733-4cf5-859f-ae773848f75b" />
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/374fe22d-fb4c-417f-876e-aaa569cddba8" />
+
 "Wizardry" is a unique painting.
 
 ## Obtaining
