@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/5119419e-e9f5-46af-8a90-ac10280fe7da" />
+
 The **Primitive Mace** is a crude club of chitin scraps and bones, used by [[Goblin Brutes|Goblin Brute]]. It hits hard but breaks quickly.
 
 ## Obtaining
@@ -6,7 +9,7 @@ The **Primitive Mace** is a crude club of chitin scraps and bones, used by [[Gob
 
 ## Usage
 
-The Primitive Mace is a sword-like weapon that deals *4*⁽¹⁾ attack damage and has *50*⁽¹⁾ durability. It cannot be used as furnace fuel.
+The Primitive Mace deals *4*⁽¹⁾ attack damage and has *50*⁽¹⁾ durability.
 
 ### Crafting
 
