@@ -1,6 +1,6 @@
 ![Goblin Commanding](https://raw.githubusercontent.com/WinDanesz/TracesOfTheFallen/refs/heads/1.12.2/docs/images/image50.png)
 
-When using a [[Goblin Totem]], it will emit a soundwave and work on both the main and off hand, while consuming durability. [[Goblin Broods|Gobling Brood]] can be commanded with the totem; that is, when there is three or less... Any more, and goblins might be more inclined to overthrowing you. 
+When using a [[Goblin Totem]], it will emit a soundwave and work on both the main and off hand, while consuming durability. [[Goblin Broods|Goblin Brood]] can be commanded with the totem; that is, when there is three or less... Any more, and goblins might be more inclined to overthrowing you. 
 
 The totem must be activated by clicking it for a few seconds. 
 
