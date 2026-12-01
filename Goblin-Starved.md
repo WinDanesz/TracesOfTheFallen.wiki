@@ -2,7 +2,7 @@
 <img width="168" height="266" alt="image" src="https://github.com/user-attachments/assets/2aad524f-56b2-45c8-a70b-f964e0fb6f2a" />
 
 
-**Goblin Starved** are the weakest hostile variant of the [[Goblins]] tribe. Slightly faster than standard broods, they attack empty-handed, do not pick up items, and can be temporarily allied using a [[Goblin Totem]].
+**Starved Goblins** are the weakest hostile variant of [[Goblins]]. Slightly faster than [[broods|Goblin Brood]], they attack empty-handed, do not pick up items, and can be temporarily allied using a [[Goblin Totem]].
 
 ## Spawning
 
@@ -10,7 +10,7 @@ Goblin Starved do not spawn naturally in biomes or inside [[Goblin Caverns|Gobli
 
 ## Drops
 
-When killed, starved drop common goblin items (from the table `entities/goblin`) including sticks, feathers, and iron nuggets)
+When killed, starved goblins drop common goblin items (from the table `entities/goblin`) including sticks, feathers, and iron nuggets)
 
 <details>
 <summary>Click to view full loot table</summary>
@@ -28,7 +28,7 @@ Rolls **1–2** times per kill. Each level of **Looting** adds **0–1** extra i
 | Raw Rabbit | 0–2 | 12 | |
 | Leather | 0–2 | 12 | |
 | Fermented Spider Eye | 0–1 | 8 | |
-| Flint and Steel | 1 | 5 | Spawns with 25%–75% durability |
+| Flint and Steel | 1 | 5 | 25%–75% durability |
 | Rabbit Hide | 0–1 | 3 | |
 
 </details>
