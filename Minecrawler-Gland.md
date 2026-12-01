@@ -1,4 +1,7 @@
-The **Minecrawler Gland** is a slick, potent organ taken from [[Minecrawlers|Minecrawler]]. It brings spent macabre curios back to life.
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/c4e975bb-2b8b-458e-818f-0fee9c7e59fa" />
+
+The **Minecrawler Gland** is a slick, potent organ taken from [[Minecrawlers|Minecrawler]]. Whatever arcane powers it holds, it is able to bring back to life certain macabre artifacts.
 
 ## Obtaining
 
@@ -18,6 +21,9 @@ Right-click a placed [[Wet Specimen]] or [[Hand of Glory]] with a gland to resto
 | Version | Changes |
 | :--- | :--- |
 | **1.1.0** | Added the Minecrawler Gland. |
+
+## Trivia
+The gland was first planned to make a unique type of [[tea|Porcelain-Pot]], but as of 1.1.0, the drink's scope was delaying a release, so the gland's main purpose is not yet implemented.
 
 ## Related Pages
 
