@@ -1,3 +1,8 @@
+
+| <img width="249" alt="Gold Incense Burner" src="https://github.com/user-attachments/assets/1c53c8f0-e5f1-458b-994e-d3a3e170a422" /> | <img width="194" alt="Green Incense Burner" src="https://github.com/user-attachments/assets/75c71238-0576-404d-9a49-09f91dcb48b9" /> | <img width="177" alt="White Incense Burner" src="https://github.com/user-attachments/assets/b05db44c-29a1-441c-9008-01b712bfdbcd" /> |
+| :---: | :---: | :---: |
+| **Gold** | **Green** | **White** |
+
 The **Incense Burner** is a large ornate burner that fills a whole room with fragrant smoke. It comes in **Gold**, **Green** and **White**.
 
 ## Obtaining
