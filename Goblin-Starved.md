@@ -46,25 +46,6 @@ Like other goblins, they circle targets to flank them, climb ladders, ride [[Min
 
 <br>
 
-*Note: While this lore applies to Traces of the Fallen, it is based primarily on Rebirth of the Night's (RotN) lore.*
-
-> <span style="font-family: Georgia, 'Times New Roman', serif;"><em>Goblin Starved are malnourished outcasts separated from their tribe and left behind in abandoned camps. Weakened by hunger and lacking tools or weapons, they cling to tattered surface shelters and lash out at anything that approaches.</em></span>
-
-</details>
-
-## History
-
-| Version | Changes |
-| :--- | :--- |
-| **1.1.0** | Added Goblin Starved. |
-
-## Lore
-
-<details>
-<summary>Click to expand Goblin Starved Lore</summary>
-
-<br>
-
 > <span style="font-family: Georgia, 'Times New Roman', serif;"><em>Goblin Starved are malnourished outcasts separated from their tribe and left behind in abandoned camps. Although they are not long for this world, they are also the most commonly encountered wild goblin in settlements since they are desperate, giving people a wrong assumption of what goblins are usually like.</em></span>
 
 </details>
