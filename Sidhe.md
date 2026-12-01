@@ -1,4 +1,7 @@
-The **Sidhe** is a spirit-touched, cat-like creature attuned to the spiritual realm. It accepts offerings from players and pays them back with gifts, but its tastes are unpredictable and some offerings anger it.
+
+<img width="216" height="356" alt="image" src="https://github.com/user-attachments/assets/d5672118-06ba-45d2-9f02-dde23f31cc16" />
+
+The **Sidhe** is a spirit-cat. It accepts offerings from players and pays them back with gifts, but its tastes are unpredictable and some offerings can anger it.
 
 ## Spawning
 
@@ -19,7 +22,7 @@ Right-click a Sidhe while holding an item it reacts to. By default⁽¹⁾ these
 What happens depends on the item:
 
 * **Liked:** the Sidhe takes the item in its mouth, holds it for 2 seconds, then pulls out a reward, drops it and vanishes in a puff.
-* **Disliked:** the Sidhe stands up on its hind legs, spits the item back at you and fights back before vanishing.
+* **Disliked:** it spits the item back at you before casting a [[void slash|Goblin-Shaman#spells]] and vanishing.
 
 ### Randomized barter
 
@@ -39,9 +42,17 @@ With randomization turned off, the Furred Trout gives an Ancestral Claw Necklace
 
 With JEI installed, a "Sidhe Offering" category shows each item you have offered and what it gave. Rewards you have not discovered yet stay hidden.
 
+<img width="650" height="220" alt="image" src="https://github.com/user-attachments/assets/abca8cbd-8050-4975-afb5-7130ad46ea17" />
+
+
 ## Lore
 
 [[Subterfuge]] calls them "the kitties" and says they are just a bit more attuned to the spiritual realm, with tastes as changing as the seasons.
+
+## Trivia
+
+Sidhes are loosely based on the mythological [Cat-sith](https://en.wikipedia.org/wiki/Cat-s%C3%ACth)
+A sleepy one is depicted in the [[Resting Mischief]] painting. Although not in-game, the highest level of haunting for the painting depicts what a Sidhe can look like when very distressed...
 
 ## History
 
