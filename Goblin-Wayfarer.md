@@ -62,7 +62,7 @@ If the number of goblins within a 32×16×32 area reaches *6*⁽¹⁾, they brea
 * [[Goblin Commanding]]
 * [[Goblin Totem]]
 * [[Bush Crate]]
-* [[Tent]]
+* [[Abandoned Tent]]
 * [[Ambush]]
 
 1. ↑ Features and stats are configurable.
