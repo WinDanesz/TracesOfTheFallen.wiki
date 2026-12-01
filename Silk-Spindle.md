@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/c67345c5-677f-48ea-8efb-36fbe02134dc" />
+
 The **Silk Spindle** is a spool of wound silk thread.
 
 ## Obtaining
