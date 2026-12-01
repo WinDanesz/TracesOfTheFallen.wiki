@@ -1,3 +1,7 @@
+
+<img width="640" height="320" alt="image" src="https://github.com/user-attachments/assets/1c79df3a-ad76-4e3a-a310-38d373dda8d6" />
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/96bc85bb-c0b2-4670-9093-397166cc0ee2" />
+
 "Idyllic Steppes" is a unique painting.
 
 ## Obtaining
