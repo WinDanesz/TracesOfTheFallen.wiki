@@ -10,3 +10,6 @@ Mysterious Fur has two uses:
 
 *   When used in a snowy biome, it provides a temporary buff to the player.
 *   It can be crafted into leather.
+
+## Trivia
+Whether or not this peculiar fur is related to [[furred trouts|Furred-Trout]] or something meaner, more frosty, with a bigger maw, is unknown...
