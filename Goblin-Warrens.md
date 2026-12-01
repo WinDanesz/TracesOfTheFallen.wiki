@@ -25,6 +25,6 @@ A Goblin Warren is built around a central **Hall** practically identical to that
 
 | Version | Changes |
 | :--- | :--- |
-| **1.1.0** | Added Goblin Warrens as a multi-room underground alternative to [[Goblin Caverns|Goblin Cavern]]. |
+| **1.1.0** | Added Goblin Warrens as a multi-room underground alternative to the [[Goblin Cavern]]. |
 
 1. ↑ Generation spacing, depth, room chances, and nest counts are configurable.
