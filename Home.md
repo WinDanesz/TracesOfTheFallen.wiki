@@ -1,4 +1,5 @@
 Welcome to the Traces of the Fallen wiki!
+**Not all content from V1.1.0 has been covered yet, the wiki is still WIP**
 
 ## Traces
 * [[Lost Cargo]]
