@@ -34,6 +34,8 @@ Welcome to the Traces of the Fallen wiki!
 * [[Portrait]]
 * [[Goblin Totem]]
 
+<img width="700" height="542" alt="image" src="https://github.com/user-attachments/assets/2acacbe5-c8ae-4694-b862-70a520159bb7" />
+
 ## Mobs
 * [[Specter]]
 * [[Familiar Specter]]
