@@ -1,3 +1,7 @@
+
+<img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/1be3fc8b-4826-4391-b862-a3798c81f64b" />
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/fb0fc4ca-5e36-4e9b-9be1-7edcedbe5c77" />
+
 "Resting Mischief" is a unique painting depicting a sleepy [[Sidhe]].
 
 ## Obtaining
