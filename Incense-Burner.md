@@ -2,8 +2,8 @@ The **Incense Burner** is a large ornate burner that fills a whole room with fra
 
 ## Obtaining
 
-* Curios in closed [[Stone Chests|Stone Chest]].
-* Curio's Cargo in [[Lost Cargo]].
+* Closed [[Stone Chests|Stone Chest]].
+* [[Lost Cargo]].
 * The Gold Incense Burner is sold by [[Subterfuge]] in [[Subterfuge's Shop]] for 12 Tallies.
 
 ## Usage
