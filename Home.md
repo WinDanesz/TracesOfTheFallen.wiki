@@ -10,6 +10,7 @@ Welcome to the Traces of the Fallen wiki!
 * [[Stone Circle]]
 
 ## Effects
+<img width="639" height="160" alt="image" src="https://github.com/user-attachments/assets/589e2b9e-d547-44ca-b702-c09d3645a200" />
 * [[Bliss]]
 
 ## Mechanics
@@ -18,6 +19,7 @@ Welcome to the Traces of the Fallen wiki!
 * [[Goblin Commanding]]
 
 ## Unique Loot
+<img width="1149" height="541" alt="image" src="https://github.com/user-attachments/assets/fadfe879-335a-4947-9297-149153819d6a" />
 * [[Veiled Mask]]
 * [[Ward of Blades]]
 * [[Mysterious Fur]]
@@ -34,9 +36,8 @@ Welcome to the Traces of the Fallen wiki!
 * [[Portrait]]
 * [[Goblin Totem]]
 
-<img width="700" height="542" alt="image" src="https://github.com/user-attachments/assets/2acacbe5-c8ae-4694-b862-70a520159bb7" />
-
 ## Mobs
+<img width="700" height="542" alt="image" src="https://github.com/user-attachments/assets/2acacbe5-c8ae-4694-b862-70a520159bb7" />
 * [[Specter]]
 * [[Familiar Specter]]
 * [[Goblin]]
