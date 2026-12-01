@@ -1,10 +1,10 @@
 <img width="184" height="332" alt="image" src="https://github.com/user-attachments/assets/c347388f-cfe7-4888-a144-da0624412910" />
 
-**Goblin Wayfarers** are the often nomadic, adult melee fighters of the [[Goblins]] tribe. They fight with a [[Stone Sword]] and can be temporarily allied using a [[Goblin Totem]].
+**Goblin Wayfarers** are the often nomadic, adult melee fighters of the [[Goblins]] tribe. They fight with a Stone Sword and can be temporarily allied using a [[Goblin Totem]].
 
 ## Spawning
 
-Goblin Wayfarers do not spawn naturally in biomes or inside underground [[Goblin Caverns|Goblin Cavern]] and [[Goblin Warrens|Goblin Warren]]. Instead, they spawn on the surface as part of an [[Ambush]] when a player approaches a [[Bush Crate]] (*50%*⁽¹⁾ chance) or [[Tent]], often leading a group of [[Goblin Broods|Goblin Brood]].
+Goblin Wayfarers do not spawn naturally in biomes or inside underground [[Goblin Caverns|Goblin Cavern]] and [[Goblin Warrens|Goblin Warren]]. Instead, they spawn on the surface as part of an [[Ambush]] when a player approaches a [[Bush Crate]] (*50%*⁽¹⁾ chance) or [[Abandoned Tent]], often leading a group of [[Goblin Broods|Goblin Brood]].
 
 ## Drops
 
@@ -20,11 +20,11 @@ When killed, Goblin Wayfarers roll *1–2* times on the `entities/goblin` loot t
 * *1* Flint and Steel at 25%–75% durability (weight: 5)
 * *0–1* Rabbit Hide (weight: 3)
 
-Each level of Looting can add *0–1* extra item per roll. They also have a standard chance to drop their equipped [[Stone Sword]].
+Each level of Looting can add *0–1* extra item per roll. They also have a standard chance to drop their equipped Stone Sword.
 
 ## Behavior
 
-Goblin Wayfarers are melee fighters (`0.2` movement speed and `32`-block follow range) with configurable maximum health and attack damage⁽¹⁾. They always spawn equipped with a [[Stone Sword]] in their mainhand.
+Goblin Wayfarers are melee fighters (`0.2` movement speed and `32`-block follow range) with configurable maximum health and attack damage⁽¹⁾. They always spawn equipped with a Stone Sword in their mainhand.
 
 Inheriting their AI from [[Goblin Broods|Goblin Brood]], Goblin Wayfarers circle around targets to strike from behind, climb ladders, ride [[Minecrawlers|Minecrawler]] as mounts, and flee when a nearby [[Wrought Bomb]]'s fuse is lit. Unlike Goblin Broods, they do not pick up dropped items or armor off the ground, nor do they carry or deliver Wrought Bombs.
 
