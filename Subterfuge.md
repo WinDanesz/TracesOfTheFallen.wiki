@@ -1,4 +1,7 @@
+<details>
+<summary>Click to reveal portrait</summary>
 <img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/8b5501b1-9bf4-4a2a-8241-d7080794fe12" />
+</details>
 
 **Subterfuge** is a merchant NPC who sells trinkets and curiosities in exchange for Tallies.
 
