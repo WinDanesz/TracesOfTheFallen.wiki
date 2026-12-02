@@ -1,3 +1,6 @@
+
+<img width="477" height="337" alt="image" src="https://github.com/user-attachments/assets/221ba99d-0576-4200-82fa-3b28636b55c6" />
+
 A **Minecrawler Cocoon** is a bundle of silk and wax where [[Minecrawlers|Minecrawler]] store their prey.
 
 ## Obtaining
