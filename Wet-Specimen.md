@@ -12,6 +12,10 @@ The jar has *6*⁽¹⁾ uses and a *60*⁽¹⁾-second cooldown. Once its uses r
 
 The jar can also be placed as a decoration.
 
+## Trivia
+
+The base idea for this item was originally suggested by **Moreira** as a "Pickled Creature".
+
 ## History
 
 | Version | Changes |
