@@ -1,3 +1,7 @@
+
+<img width="498" height="490" alt="image" src="https://github.com/user-attachments/assets/76956288-98ad-49a4-a0dc-230e1cc5686b" />
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/3316e80c-938a-4f87-a841-2125888c391a" />
+
 The **Spinning Wheel** is a workstation for spinning thread: it turns String into [[Silk Spindles|Silk Spindle]] and spindles into [[Silk Rope]].
 
 ## Obtaining
