@@ -18,6 +18,10 @@ The Hand of Glory works both when held and when placed. It has 3 charges.
 
 Once its charges are spent, its glory has burned out. A spent Hand of Glory can be recharged with a [[Minecrawler Gland]] (1 charge per gland).
 
+## Trivia
+
+The base idea for this item was originally suggested by **Moreira**.
+
 ## History
 
 | Version | Changes |
