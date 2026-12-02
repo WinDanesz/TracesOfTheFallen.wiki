@@ -1,4 +1,7 @@
-The **Clay Pot** is a fired clay jar. Pots found in the [[Ancient Vault]] may hide some loot.
+
+<img width="221" height="301" alt="image" src="https://github.com/user-attachments/assets/16dae593-e533-4762-b889-26853766310a" />
+
+The **Clay Pot** is an ancient form of storage. Pots found in the [[Ancient Vault]] may hide some loot.
 
 ## Obtaining
 
