@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/b33bd66b-21d2-4611-b04e-29ddd4c3eeee" />
+
 The **Crooked Bone** is a weak melee weapon carried by [[Goblin Broods|Goblin Brood]]: someone's dinner leftover, still sharp enough to poke.
 
 ## Obtaining
@@ -6,7 +9,7 @@ The **Crooked Bone** is a weak melee weapon carried by [[Goblin Broods|Goblin Br
 
 ## Usage
 
-The Crooked Bone is a sword-like weapon that deals *2*⁽¹⁾ attack damage and has 70 durability. It cannot be used as furnace fuel.
+The Crooked Bone deals *2*⁽¹⁾ attack damage and has 70 durability.
 
 ### Crafting
 
