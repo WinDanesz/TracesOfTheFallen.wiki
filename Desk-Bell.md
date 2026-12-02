@@ -1,4 +1,7 @@
-The **Desk Bell** is a small brass service bell.
+
+<img width="133" height="117" alt="image" src="https://github.com/user-attachments/assets/a619efce-dd00-4cc6-8354-311bb53ce4ca" />
+
+_Ding_... _DING DING DING DING DING_
 
 ## Obtaining
 
