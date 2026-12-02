@@ -1,7 +1,7 @@
 
 <img width="177" height="177" alt="image" src="https://github.com/user-attachments/assets/8609d0ef-adb4-4c46-b3cb-55a35c1508a6" />
 
-The **Wrought Caged Lamp** is an old _ferrought_ lamp that reacts to ancient magic: it flares up whenever someone travels through a nearby [[Stone Circle]].
+The **Wrought Caged Lamp** is an old _ferrought_ [lamp](Lamps) that reacts to ancient magic: it flares up whenever someone travels through a nearby [[Stone Circle]].
 
 ## Obtaining
 
