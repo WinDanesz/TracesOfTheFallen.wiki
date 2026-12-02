@@ -9,6 +9,8 @@ Bush Crates can be found on the surface in most biomes.
 
 Bush Crates contain stolen and lost miscellaneous loot, similar to what can be found in dungeons. Opening the crate grants one main bundle of supplies, along with a chance for bonus headgear and artifacts:
 
+<img width="177" height="176" alt="image" src="https://github.com/user-attachments/assets/7004008b-1775-49be-b2df-323fed421f79" />
+
 * **Common Items (Common):** Misc materials, food, arrows, and occasional cleaners or wheels.
 * **Damaged Gear (Common):** Worn chainmail and iron equipment, bows, and shields, sometimes enchanted.
 * **Dungeon Loot (Uncommon):** Miscellaneous treasures similar to standard dungeon chests.
