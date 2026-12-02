@@ -14,6 +14,10 @@ The Floater is not found in any loot table yet. It is available from the creativ
 * **Worn:** equip it in the leggings slot. While you are in water, it pushes you up toward the surface and holds you there, and you take no fall damage when you land in water.
 * **Placed:** can be placed on the ground or walls as decoration.
 
+## Trivia
+
+The alternative design was deemed to kitsch to be enabled by default.
+
 ## History
 
 | Version | Changes |
