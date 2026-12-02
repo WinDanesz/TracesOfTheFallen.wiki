@@ -2,6 +2,8 @@
 
 The Veiled Mask is a unique piece of headwear that makes skeletons ignore the wearer.
 
+<img width="177" height="161" alt="image" src="https://github.com/user-attachments/assets/7bada5ef-c8ec-4d0f-afc2-164511616f47" />
+
 ## Obtaining
 The Veiled Mask can be found as unique loot in various [[Traces|Home]].
 
