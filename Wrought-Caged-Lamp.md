@@ -1,4 +1,7 @@
-The **Wrought Caged Lamp** is an old wrought-iron lamp that reacts to ancient magic: it flares up whenever someone travels through a nearby [[Stone Circle]].
+
+<img width="177" height="177" alt="image" src="https://github.com/user-attachments/assets/8609d0ef-adb4-4c46-b3cb-55a35c1508a6" />
+
+The **Wrought Caged Lamp** is an old _ferrought_ lamp that reacts to ancient magic: it flares up whenever someone travels through a nearby [[Stone Circle]].
 
 ## Obtaining
 
@@ -7,7 +10,7 @@ The **Wrought Caged Lamp** is an old wrought-iron lamp that reacts to ancient ma
 
 ## Usage
 
-The Wrought Caged Lamp gives off a light level of 8. When a player teleports through a [[Stone Circle]] within 16 blocks, the lamp flashes to full brightness (light level 15) for 2 seconds.
+The Wrought Caged Lamp gives off a light level of 8, with states for ceiling, wall, and ground placement. When a player teleports through a [[Stone Circle]] within 16 blocks, the lamp flashes to full brightness (light level 15) for 2 seconds.
 
 A [[Zap Charge]] aimed near a Wrought Caged Lamp sends its bolt to the lamp.
 
