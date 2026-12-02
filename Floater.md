@@ -16,7 +16,7 @@ The Floater is not found in any loot table yet. It is available from the creativ
 
 ## Trivia
 
-The alternative design was deemed to kitsch to be enabled by default.
+The white variant (which was the original model) was deemed too kitsch to be enabled by default.
 
 ## History
 
