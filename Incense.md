@@ -1,3 +1,9 @@
+
+| <img width="160" alt="Incense" src="https://github.com/user-attachments/assets/9158f550-7566-4d49-aeed-29fc1ed886a6" /> | <img width="160" alt="Incense Stick" src="https://github.com/user-attachments/assets/33ff5f77-4f14-473b-8afb-edabbfb1b3d3" /> |
+| :---: | :---: |
+| **Incense** | **Incense Stick** |
+
+
 **Incense** is a fragrant resin that burns with a calming scent. Burning incense gives the [[Serenity]] effect to everyone nearby.
 
 ## Obtaining
@@ -12,6 +18,8 @@
 ### Incense Stick
 
 Combine 1 Incense and 1 Stick in a crafting grid to make an **Incense Stick**, a small placeable block.
+
+<img width="129" height="91" alt="image" src="https://github.com/user-attachments/assets/918a63a6-be9b-47e2-ac5b-62f71098a34a" />
 
 * Light a placed stick with Flint and Steel or a Fire Charge.
 * It burns for *5-10*⁽¹⁾ minutes, slowly burning down through 8 stages, and then stays as a burnt-out stick.
