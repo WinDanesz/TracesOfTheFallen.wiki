@@ -12,6 +12,8 @@ The **Wrought Caged Lamp** is an old _ferrought_ lamp that reacts to ancient mag
 
 The Wrought Caged Lamp gives off a light level of 8, with states for ceiling, wall, and ground placement. When a player teleports through a [[Stone Circle]] within 16 blocks, the lamp flashes to full brightness (light level 15) for 2 seconds.
 
+<img width="776" height="762" alt="image" src="https://github.com/user-attachments/assets/697870aa-5b20-427b-8394-493defbdcfaa" />
+
 A [[Zap Charge]] aimed near a Wrought Caged Lamp sends its bolt to the lamp.
 
 ## History
