@@ -1,8 +1,11 @@
+
+<img width="265" height="308" alt="image" src="https://github.com/user-attachments/assets/0b28fb2b-e13e-4970-a75c-4351fd141a89" />
+
 The **Dan Coil** is an Old World electric trap. Two coils facing each other create an invisible tripwire, and anything that walks between them is zapped with an arc of lightning.
 
 ## Obtaining
 
-The Dan Coil does not generate in the world yet. It is available from the creative inventory.
+The Dan Coil does not generate in the world yet. It is available from the creative inventory (planned to be used in vaults).
 
 ## Usage
 
