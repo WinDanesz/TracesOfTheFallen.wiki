@@ -16,7 +16,7 @@ The **Furred Trout** is a rare, oddly furry fish. It is the one offering a [[Sid
 
 ## Trivia
 
-The base idea for this item was originally suggested by **Moreira**, for use with the [[Plaque]]
+The base idea for this item was originally suggested by **Moreira**, for use with the [[Plaque]].
 
 ## History
 
