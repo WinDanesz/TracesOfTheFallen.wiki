@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/22a3b968-e4b9-4682-a310-a238c04fa6b2" />
+
 The **Bone Rattle** is a goblin charm that speeds up you, nearby players and your pets. [[Goblin Shamans|Goblin Shaman]] use the same rattle as a support spell for their tribe.
 
 ## Obtaining
