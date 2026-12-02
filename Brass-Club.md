@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/e40a005b-fcce-475c-b00b-ae0b7ba32ac2" />
+
 The **Brass Club** is a strange brass relic from underground ruins, repurposed into a heavy club.
 
 ## Obtaining
@@ -6,11 +9,11 @@ The **Brass Club** is a strange brass relic from underground ruins, repurposed i
 
 ## Usage
 
-The Brass Club is a sword-like weapon that deals *4.5*⁽¹⁾ attack damage and has *180*⁽¹⁾ durability.
+The Brass Club deals *4.5*⁽¹⁾ attack damage and has *180*⁽¹⁾ durability.
 
-## Trivia
+## Lore
 
-* Goblin lore says wild tribes repurpose old brass pieces into weapons, but goblins do not spawn with Brass Clubs themselves.
+* Goblin lore says wild tribes repurpose old brass pieces into weapons, but goblins do not spawn with Brass Clubs themselves (at least yet).
 
 ## History
 
