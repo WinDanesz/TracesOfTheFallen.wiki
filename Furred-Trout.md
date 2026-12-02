@@ -14,15 +14,15 @@ The **Furred Trout** is a rare, oddly furry fish. It is the one offering a [[Sid
 * Eat it to restore 2 hunger (1 drumstick) and 0.4 saturation.
 * Offer it to a [[Sidhe]] for a reward. With the default settings the Furred Trout never angers a Sidhe.
 
+## Trivia
+
+The base idea for this item was originally suggested by **Moreira**, for use with the [[Plaque]]
+
 ## History
 
 | Version | Changes |
 | :--- | :--- |
 | **1.1.0** | Added the Furred Trout. |
-
-## Trivia
-
-This base idea for this item was originally suggested by **Moreira**, for use with the [[Plaque]]
 
 ## Related Pages
 
