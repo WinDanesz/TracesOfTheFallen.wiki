@@ -1,4 +1,12 @@
+
+
+| <img width="160" alt="image" src="https://github.com/user-attachments/assets/26b71612-5611-4f8b-9da2-20b9404d1810" /> | <img width="160" alt="image" src="https://github.com/user-attachments/assets/acae6ce4-21c6-4bf6-8d15-bc67dbaf56d5" /> | <img width="160" alt="image" src="https://github.com/user-attachments/assets/fb9e1bb7-bf66-4566-b886-726852ca2a95" /> | <img width="160" alt="image" src="https://github.com/user-attachments/assets/e61eba93-a520-4b8b-9e54-7b705e085142" /> |
+| :---: | :---: | :---: | :---: |
+
+
 **Chitin Armor** is an armor set made from [[Minecrawler]] [[Chitin]]. It sits between iron and diamond, and a full set hides you from Minecrawlers.
+
+<img width="311" height="663" alt="image" src="https://github.com/user-attachments/assets/b19dce30-a79f-4567-96be-c32dc4e4a922" />
 
 ## Obtaining
 
