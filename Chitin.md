@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/fdb38852-e8e2-4ded-920c-4ba1236550bb" />
+
 **Chitin** is a tough shell plate taken from [[Minecrawlers|Minecrawler]]. It is the material for [[Chitin Armor]].
 
 ## Obtaining
