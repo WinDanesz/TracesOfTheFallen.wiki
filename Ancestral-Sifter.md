@@ -1,3 +1,8 @@
+
+<img width="463" height="561" alt="ezgif-36b58616db1e73a5" src="https://github.com/user-attachments/assets/f4803f13-eb65-4deb-84f5-ce82b3fe9cd7" />
+
+<img width="463" height="561" alt="ezgif-3225908ab48d79b9" src="https://github.com/user-attachments/assets/c60adcbc-cffc-444b-8582-cbc1f71f3034" />
+
 The **Ancestral Sifter** is an old feather-and-string sieve that slowly sifts small finds out of the wind, water or lava around it. It comes in two styles, **Golden** and **Red**.
 
 ## Obtaining
@@ -41,5 +46,6 @@ Hitting a sifter *3*⁽¹⁾ times knocks it loose as an item. Explosions also k
 
 * [[Stone Chest]]
 * [[Lost Cargo]]
+* [[Sifting Winds]]
 
 1. ↑ Features and stats are configurable.
