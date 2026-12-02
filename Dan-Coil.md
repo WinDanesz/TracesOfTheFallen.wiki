@@ -15,6 +15,10 @@ The Dan Coil does not generate in the world yet. It is available from the creati
 
 Lampheads do not set off Dan Coils by default⁽¹⁾. After firing, a coil needs a moment to recharge.
 
+## Trivia
+
+This block was named after WinDanesz.
+
 ## History
 
 | Version | Changes |
