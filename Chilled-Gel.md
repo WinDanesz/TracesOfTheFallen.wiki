@@ -1,3 +1,6 @@
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/bd272082-d26f-4b22-83ef-6ed9e6e36d26" />
+
 **Chilled Gel** is a cold, jelly-like substance left behind by [[Frostlings|Frostling]].
 
 ## Obtaining
@@ -7,7 +10,7 @@
 
 ## Usage
 
-Chilled Gel currently has no use.
+Chilled Gel currently has no use (it's scheduled to become food and an ingredient for a potion).
 
 ## History
 
