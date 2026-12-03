@@ -17,7 +17,7 @@
 
 ## Trivia
 
-Inside of you there are two wolves.
+Inside you there are two wolves.
 
 ## History
 
