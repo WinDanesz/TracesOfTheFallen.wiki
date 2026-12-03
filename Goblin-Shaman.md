@@ -1,3 +1,6 @@
+
+<img width="203" height="499" alt="image" src="https://github.com/user-attachments/assets/f27dd9a6-e01a-42d9-a967-791d9c9469ed" />
+
 **Goblin Shamans** are the spiritual leaders of the [[Goblins]] tribe. They avoid melee, keep their distance and cast spells. The colored feathers on a shaman's headdress decide which spells it knows.
 
 ## Spawning
@@ -14,7 +17,7 @@ Goblin Shamans use the same `entities/goblin` loot table as the [[Goblin Brood]]
 
 ## Behavior
 
-Goblin Shamans have *30*⁽¹⁾ health, deal *2*⁽¹⁾ melee damage and move slowly (`0.18` movement speed). When a target comes within 9 blocks, they strafe away from it. Between fights they perform tribal dances. They can be swayed with a [[Goblin Totem]] like other common goblins (see [[Goblin Commanding]]).
+Goblin Shamans have *30*⁽¹⁾ health, deal *2*⁽¹⁾ melee damage and move slowly (`0.18` movement speed). When a target comes within 9 blocks, they strafe away from it. Between fights they perform tribal dances. As the most spiritually in tune of their species, they can be swayed with a [[Goblin Totem]] (see [[Goblin Commanding]]).
 
 ### Feathers and schools
 
@@ -53,6 +56,19 @@ Cooldowns per tier:
 | 1 | 3-5 seconds | 18-22 seconds |
 | 2 | 8-10 seconds | 28-34 seconds |
 | 3 | 12-15 seconds | - |
+
+## Lore
+
+<details>
+<summary>Click to expand Goblin Shaman Lore</summary>
+
+<br>
+
+*Note: While this lore applies to Traces of the Fallen, it is based primarily on Rebirth of the Night's (RotN) lore.*
+
+> <span style="font-family: Georgia, 'Times New Roman', serif;"><em>Goblin Shamans are elders who have traded physical strength for deep wisdom and spiritual insight. They can be found leading a tribe in the absence of a warrior, counseling their kin, living as hermits in harmony with nature on the surface, or rarely integrate into wider society; they hold a strong bond with the animistic forces of the world. Open to learning from unorthodox sources of magic and unfamiliar beings, they are sometimes better educated in truths that the most accomplished of magicians can't grasp.</em></span>
+
+</details>
 
 ## History
 
