@@ -1,3 +1,6 @@
+
+<img width="198" height="332" alt="image" src="https://github.com/user-attachments/assets/e5efaae0-510c-4e35-82f3-d96ddcb84936" />
+
 **Goblin Trappers** are ambush specialists of the [[Goblins]] tribe. They track targets from far away and drop [[Jaw Traps|Jaw Trap]] in their path while giving chase.
 
 ## Spawning
@@ -23,7 +26,7 @@ They share the base goblin AI: they circle behind targets, climb ladders, ride [
 
 *Main page: [[Goblin Commanding]]*
 
-Goblin Trappers can be swayed with a [[Goblin Totem]] like other common goblins.
+Goblin Trappers can be swayed with a [[Goblin Totem]] like other common goblins (although they can be considered jogoblins).
 
 ## History
 
