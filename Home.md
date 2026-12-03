@@ -121,10 +121,10 @@ Welcome to the Traces of the Fallen wiki!
 * [[Jaw Trap]]
 
 ## Paintings
-* [[Lost Woods]] (In the Woods)
+* [[Lost Woods]]
 * [[Portrait]]
 * [[The Bloodcurling]]
-* [[Wheel]]
+* [[Wheel (Painting)]]
 * [[Wizardry]]
 * [[Subterfuge's (Painting)]]
 * [[Resting Mischief]]
