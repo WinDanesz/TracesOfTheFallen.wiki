@@ -12,6 +12,10 @@
 
 [[Goblin Sappers|Goblin Sapper]] place them to build walkable paths toward players that are out of reach on foot.
 
+## Trivia
+
+The salvaged scaffold seems to be made from the same mossy planks and red cloth as lost cargo/grave markers, as well as bones.
+
 ## History
 
 | Version | Changes |
