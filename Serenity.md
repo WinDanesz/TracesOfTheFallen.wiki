@@ -1,9 +1,11 @@
+
+<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/7b099a1f-470d-4934-bdb5-fa7e1a2639aa" />
+
 **Serenity** is a calming status effect given off by burning incense. It slows hunger and keeps [[Specters|Specter]] away.
 
 ## Obtaining
 
 * Standing near a burning [[Incense]] Stick or [[Censer]] (Serenity I) or [[Incense Burner]] (Serenity II).
-* Infusing a Serenity potion effect into a burning censer or incense burner.
 
 ## Effect
 
@@ -29,3 +31,5 @@
 * [[Censer]]
 * [[Incense Burner]]
 * [[Haunting]]
+
+😌
