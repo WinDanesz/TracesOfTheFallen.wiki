@@ -1,4 +1,7 @@
-The **Hay Bed** is a rough bed of hay, the kind goblins sleep on in their lairs.
+
+<img width="372" height="139" alt="image" src="https://github.com/user-attachments/assets/ea934eb7-8951-4986-b40a-d2f7e68b847a" />
+
+A rough **Hay Bed**, the kind goblins sleep on in their lairs.
 
 ## Obtaining
 
