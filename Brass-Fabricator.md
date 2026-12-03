@@ -11,6 +11,8 @@ The **Brass Fabricator** is an Old World crafting machine. It crafts regular cra
 
 The Brass Fabricator has three groups of slots:
 
+<img width="516" height="357" alt="image" src="https://github.com/user-attachments/assets/79c5a9e5-2d29-47ca-a1e1-a8eb21da97f7" />
+
 * a 3×3 **crafting grid** that takes any regular crafting recipe
 * 3 **output** slots
 * 6 **fuel** slots
@@ -20,6 +22,8 @@ The Brass Fabricator has three groups of slots:
 The fabricator only works while a [[Lamphead]] stands at it and turns its crank. Lampheads nearby find the machine on their own. While it works, it burns fuel and crafts the recipe in its grid again and again, using up the ingredients each time, until it runs out of ingredients, fuel or output space.
 
 There might be Fabricator-exclusive recipes in the future.
+
+<img width="1014" height="1054" alt="image" src="https://github.com/user-attachments/assets/0499eb61-d898-4364-8e41-7a5862f88941" />
 
 ### Fuel
 
