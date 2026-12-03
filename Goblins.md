@@ -1,3 +1,9 @@
+
+| <img width="1441" alt="The usual suspects" src="https://github.com/user-attachments/assets/6ea2d7c5-3646-4671-b6f6-36cebe5cd160" /> |
+| :---: |
+| **The usual suspects** |
+
+
 **Goblins** are hostile underground creatures that inhabit caves, ruins, and fortified warrens across the Overworld. Small and agile, they can climb ladders, ride [[Minecrawlers|Minecrawler]], flee from lit explosives, and coordinate in combat. Depending on their rank and temperament, many variants can be temporarily allied by players wielding a [[Goblin Totem]] (see [[Goblin Commanding]]).
 
 ## Goblin Variants
