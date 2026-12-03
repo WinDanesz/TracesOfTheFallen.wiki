@@ -1,3 +1,6 @@
+
+<img width="788" height="482" alt="image" src="https://github.com/user-attachments/assets/1c3f5137-b996-44a2-8ce4-66d6dd80105c" />
+
 **Minecrawlers** are large, armored, many-legged predators that nest in old mineshafts and deep caves. Goblins tame them as mounts. Their chitin is used to make [[Chitin Armor]].
 
 ## Spawning
