@@ -1,3 +1,6 @@
+
+<img width="202" height="383" alt="image" src="https://github.com/user-attachments/assets/21a3b982-7575-45f3-87df-aa7c62eb03f6" />
+
 **Goblin Sappers** are the builders of the [[Goblins]] tribe. When a player is out of reach on foot, a sapper builds a walkable bridge of [[Salvaged Scaffold]] so other mobs can reach them.
 
 ## Spawning
@@ -26,6 +29,10 @@ It then plans a path of scaffolds (up to 112 steps, with detours of up to 24 blo
 *Main page: [[Goblin Commanding]]*
 
 Goblin Sappers can be swayed with a [[Goblin Totem]] like other common goblins.
+
+## Trivia
+
+Sappers have the same model as tunnelers, but they are distinguished by their equipment.
 
 ## History
 
