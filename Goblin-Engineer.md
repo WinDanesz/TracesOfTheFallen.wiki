@@ -39,7 +39,7 @@ Goblin Engineers have *20*⁽¹⁾ health and deal *3*⁽¹⁾ damage. They spaw
 * **Dropping & Ranged Attacks:** If a target within *8* blocks becomes directly reachable on foot, the engineer sets its bomb down unlit. Once it no longer carries a bomb, it throws its Fetid Daggers at visible targets between *3* and *16* blocks away every *1.5–2.5* seconds, each poisoning on hit, before engaging in melee with its Stone Sword.
 * **Low-Health Escape:** Below 30% health, the engineer drops its bomb or seeks out an unlit Wrought Bomb nearby, ignites its fuse as a parting trap, and flees.
 
-Like other goblins, they climb ladders, ride [[Minecrawlers|Minecrawler]], and flee from lit Wrought Bombs. They do not pick up loose items off the ground, and can be temporarily allied using a [[Goblin Totem]] (see [[Goblin Commanding]]).
+Like other goblins, they climb ladders, ride [[Minecrawlers|Minecrawler]], and flee from lit Wrought Bombs. They do not pick up loose items off the ground, and can be temporarily allied using a [[Goblin Totem]] even though they are considered jorgoblins (see [[Goblin Commanding]]).
 
 ## Lore
 
