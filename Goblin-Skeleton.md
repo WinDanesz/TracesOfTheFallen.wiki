@@ -1,3 +1,6 @@
+
+<img width="165" height="289" alt="image" src="https://github.com/user-attachments/assets/6cd3d758-bff0-48a4-b85d-1d5a7c6ebea2" />
+
 **Goblin Skeletons** are undead goblins raised by Animism [[Goblin Shamans|Goblin Shaman]]. They fight for their summoner for a few minutes and then crumble.
 
 ## Spawning
