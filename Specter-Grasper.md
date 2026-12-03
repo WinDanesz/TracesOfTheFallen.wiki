@@ -1,8 +1,11 @@
-The **Specter Grasper** is a larger, glowing, more dangerous form of [[Specter]] that hunts players with a very high [[Haunting]] level.
+
+<img width="752" height="626" alt="image" src="https://github.com/user-attachments/assets/5f3ef149-fcb8-49e4-be99-d79a6bb8a10f" />
+
+The **Specter Grasper** is a larger, more dangerous specter that hunts players with a very high [[Haunting]] level.
 
 ## Spawning
 
-Specter Graspers replace regular Specters in random haunting spawns:
+Specter Graspers replace regular [[Specters]] in random haunting spawns:
 
 * At a haunting level of 85 or more, each random haunting spawn has a 50% chance to be a Specter Grasper.
 * At 95 or more, every random haunting spawn is a Specter Grasper.
