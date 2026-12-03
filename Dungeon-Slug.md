@@ -1,3 +1,6 @@
+
+<img width="441" height="204" alt="image" src="https://github.com/user-attachments/assets/509776e9-8650-4255-8fd3-49b03d59410e" />
+
 **Dungeon Slugs** are slimy cave slugs that crawl along walls and ceilings, waiting to drop onto the back of anyone passing below.
 
 ## Spawning
