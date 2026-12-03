@@ -1,4 +1,7 @@
-The **Ancient Vault** is a sprawling underground dungeon of stone brick halls, corridors and rooms, built long ago by the same people who made the larger ruins. Goblins have moved into parts of it, and Gnossics, Lampheads and hidden traps guard the rest.
+
+<img width="600" alt="ancient vault" src="https://github.com/user-attachments/assets/fb18ed5d-8c8a-4e83-bf27-cead8a0b172d" />
+
+The **Ancient Vault** is a sprawling underground dungeon of stone brick halls, corridors and rooms, built long ago by an unknown group. Goblins have moved into parts of it, and Gnossics, Lampheads and hidden traps guard the rest.
 
 ## Generation
 
@@ -8,16 +11,21 @@ Each dungeon grows outward from a starting room through its doorways, up to 20 p
 
 ## Rooms
 
+<details>
+<summary> Room Summary </summary>
+
 | Room | Contents |
 | :--- | :--- |
-| **Origin (teleporter room)** | The starting room. Holds a [[Stone Circle]], [[Wrought Caged Lamps|Wrought Caged Lamp]] and rich [[Stone Chests|Stone Chest]]. |
-| **Factory hall** | A [[Brass Fabricator]], [[Brass Gas Lamps|Lamps]], Stone Chests and a persistent [[Lamphead]]. |
-| **Claustrophobic cross** | A cramped crossing lit by [[Caged Lamps|Lamps]], with Stone Chests. |
-| **Pots room** | Rich Stone Chests, [[Clay Pots|Clay Pot]], crystal skulls, a [[Guillotine]] trap and [[Gnossic Masks|Gnossic]] on its gates (*50%*⁽¹⁾ per gate). |
-| **Moon cross** | A carved room with Stone Chests and Wrought Caged Lamps. Generates at most once per dungeon. |
-| **Goblin camp** | A goblin camp with [[Goblin Nests|Goblin Nest]], [[Hay Beds|Hay Bed]] and [[Bone Piles|Bone Pile]], home to a [[Goblin Wayfarer]], sometimes a [[Goblin Shaman]] (50%) and 1-2 guards ([[Goblin Warriors|Goblin Warrior]] or [[Goblin Trappers|Goblin Trapper]]). |
-| **Goblin infestation** | A larger room taken over by goblins: 2-4 Goblin Nests, the same camp inhabitants, [[Wrought Bombs|Wrought Bomb]], [[Salvaged Scaffolds|Salvaged Scaffold]] and scattered traces. |
+| **Origin (teleporter room)** | The starting room. Holds a [Stone Circle](Stone-Circle), [Wrought Caged Lamps](Wrought-Caged-Lamp) and rich [Stone Chests](Stone-Chest). |
+| **Factory hall** | A [Brass Fabricator](Brass-Fabricator), [Brass Gas Lamps](Lamps), Stone Chests and a persistent [Lamphead](Lamphead). |
+| **Claustrophobic cross** | A cramped crossing lit by [Caged Lamps](Lamps), with Stone Chests. |
+| **Pots room** | Rich Stone Chests, [Clay Pots](Clay-Pot), crystal skulls, a [Guillotine](Guillotine) trap and [Gnossic Masks](Gnossic) on its gates (*50%*⁽¹⁾ per gate). |
+| **Moon cross** | A large pool room with a large carved stone moon in the middle, with Stone Chests and Wrought Caged Lamps. Generates at most once per dungeon. |
+| **Goblin camp** | A goblin camp with [Goblin Nests](Goblin-Nest), [Hay Beds](Hay-Bed) and [Bone Piles](Bone-Pile), home to a [Goblin Wayfarer](Goblin-Wayfarer), sometimes a [Goblin Shaman](Goblin-Shaman) (50%) and 1-2 guards ([Goblin Warriors](Goblin-Warrior) or [Goblin Trappers](Goblin-Trapper)). |
+| **Goblin infestation** | A larger room taken over by goblins: 2-4 Goblin Nests, the same camp inhabitants, [Wrought Bombs](Wrought-Bomb), [Salvaged Scaffolds](Salvaged-Scaffold) and scattered traces. |
 | **Corridors and dead ends** | Halls, crossings, T-junctions and corners. Dead ends can be plain, collapsed or a small library. |
+
+</details>
 
 Stone Chests in the origin room and the pots room always have rich loot. Other rooms' chests usually have common loot.
 
@@ -35,6 +43,7 @@ Stone Chests in the origin room and the pots room always have rich loot. Other r
 
 ## Related Pages
 
+* [[Stone Circle]]
 * [[Stone Chest]]
 * [[Gnossic]]
 * [[Lamphead]]
