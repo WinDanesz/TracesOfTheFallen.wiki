@@ -1,3 +1,6 @@
+
+<img width="353" height="331" alt="image" src="https://github.com/user-attachments/assets/b0c8a496-456f-467e-938f-255a25d8102e" />
+
 **Salvaged Scaffolds** are rickety climbable platforms that goblins build from scavenged wood. [[Goblin Sappers|Goblin Sapper]] use them to bridge gaps and reach players.
 
 ## Obtaining
@@ -7,7 +10,7 @@
 
 ## Usage
 
-Salvaged Scaffolds can be climbed like ladders, so they work as both floors and towers. [[Goblin Sappers|Goblin Sapper]] place them to build walkable paths toward players that are out of reach on foot.
+[[Goblin Sappers|Goblin Sapper]] place them to build walkable paths toward players that are out of reach on foot.
 
 ## History
 
