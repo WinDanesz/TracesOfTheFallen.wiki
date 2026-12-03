@@ -1,4 +1,7 @@
-The **Guillotine** is a hidden blade trap set into the ceilings of the [[Ancient Vault]].
+
+<img width="221" height="252" alt="image" src="https://github.com/user-attachments/assets/21d79fb9-edaa-4aa4-bb63-90343be27736" />
+
+The **Guillotine** is a hidden blade trap set into the ceilings and walls of the [[Ancient Vault]].
 
 ## Obtaining
 
@@ -6,7 +9,7 @@ The **Guillotine** is a hidden blade trap set into the ceilings of the [[Ancient
 
 ## Usage
 
-When a Guillotine receives a redstone signal, its blade drops down until it hits a solid block, breaking soft blocks such as grass on the way. Anything caught under the blade takes 10 damage. The blade stays down for 30 seconds.
+When a Guillotine receives a wireless signal from a [[Stone Receiver|Stone Pressure Plate]] or a redstone signal, its blade drops down or horizontally until it hits a solid block, breaking soft blocks such as grass on the way. Anything caught under the blade takes 10 damage. The blade stays down for 30 seconds.
 
 ### Ancient Vault traps
 
