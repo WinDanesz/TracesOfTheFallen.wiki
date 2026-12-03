@@ -50,7 +50,7 @@ Like other goblins, they climb ladders, ride [[Minecrawlers|Minecrawler]], and f
 
 *Note: While this lore applies to Traces of the Fallen, it is based primarily on Rebirth of the Night's (RotN) lore.*
 
-> <span style="font-family: Georgia, 'Times New Roman', serif;"><em>Goblin Engineers are clever craftspeople and demolitionists who maintain the tribe's unstable explosives and breach fortified defenses. Often rising from well-fed jorgoblins whose sharper senses and intellect suit delicate bomb work, they direct younger broods on the battlefield while keeping volatile charges ready for emergencies.</em></span>
+> <span style="font-family: Georgia, 'Times New Roman', serif;"><em>Goblin Engineers are clever craftspeople and demolitionists who maintain the tribe's unstable explosives and breach fortified defenses. Often rising from well-fed jorgoblins whose sharper senses and intellect suit delicate bomb work, they direct younger broods on the battlefield while keeping volatile charges ready for emergencies. Alongside warriors, they are the most likely to leave their tribe and integrate into larger society.</em></span>
 
 </details>
 
