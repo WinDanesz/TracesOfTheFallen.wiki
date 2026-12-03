@@ -1,4 +1,7 @@
-**Ink Slugs** are a dark relative of the [[Dungeon Slug]] that blind their victims while clinging to them.
+
+<img width="457" height="251" alt="image" src="https://github.com/user-attachments/assets/3252831f-9c78-4811-83f1-a9225048692c" />
+
+**Ink Slugs** are a superficially similar but completely separate being to the [[Dungeon Slug]]. They blind their victims while clinging to them.
 
 ## Spawning
 
