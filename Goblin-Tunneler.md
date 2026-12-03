@@ -1,3 +1,6 @@
+
+<img width="202" height="383" alt="image" src="https://github.com/user-attachments/assets/21a3b982-7575-45f3-87df-aa7c62eb03f6" />
+
 **Goblin Tunnelers** are the miners of the [[Goblins]] tribe. If a player stays in one place for too long, a tunneler digs a ladder-lined shaft and tunnel straight to them.
 
 ## Spawning
@@ -30,6 +33,10 @@ The config can limit tunnelers to blocks below a given harvest level and set per
 *Main page: [[Goblin Commanding]]*
 
 Goblin Tunnelers can be swayed with a [[Goblin Totem]] like other common goblins.
+
+## Trivia
+
+Tunnelers have the same model as sappers, but they are distinguished by their equipment.
 
 ## History
 
