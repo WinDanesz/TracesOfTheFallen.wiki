@@ -1,4 +1,7 @@
-**Lampheads** are sturdy brass-headed constructs found in the factory halls of the [[Ancient Vault]]. Once tamed they guard their owner and operate the [[Brass Fabricator]].
+
+<img width="248" height="634" alt="image" src="https://github.com/user-attachments/assets/b0810dc6-89fb-4db1-9921-4e7b9030d7d8" />
+
+**Lampheads** are sturdy brass & _ferrought_ constructs found in the factory halls of the [[Ancient Vault]]. Once tamed they guard their owner and operate the [[Brass Fabricator]].
 
 ## Spawning
 
@@ -14,12 +17,12 @@ Lampheads do not spawn naturally. Each factory hall room of the [[Ancient Vault]
 
 Lampheads have *35*⁽¹⁾ health, 4 armor, deal *6*⁽¹⁾ damage with strong knockback and move at `0.225` speed. Untamed Lampheads are hostile to players.
 
-* **Head slam:** a heavy slam that hits everything around it for 1.5 times its normal damage and knockback. Untamed Lampheads do not hit each other.
+* **Head slam:** hits everything around it for 1.5 times its normal damage and knockback. Untamed Lampheads do not hit each other.
 * **Regeneration:** when hurt and out of combat, a Lamphead sits down and heals half a heart every 2 seconds.
 
 ### Taming
 
-Right-click an untamed Lamphead with a **Nether Star** to tame it. Sneak + right-click a tamed Lamphead to switch between three modes:
+Zap an untamed Lamphead with a **[[Zap Charge]]** to rewire it. Sneak + right-click a tamed Lamphead to switch between three modes:
 
 | Mode | Follows and wanders | Defends owner |
 | :--- | :---: | :---: |
@@ -32,7 +35,7 @@ Right-click an untamed Lamphead with a **Nether Star** to tame it. Sneak + right
 Lampheads look for nearby machines they can work:
 
 * **[[Brass Fabricator]]:** a Lamphead standing at the fabricator turns its crank, which is the only way the fabricator crafts.
-* **[[Stone Compartment]]:** a Lamphead slides open the heavy lid of a Stone Compartment, which players cannot open themselves.
+* **[[Stone Compartment]]:** a Lamphead unseals the heavy lid of a Stone Compartment, which players cannot open themselves.
 
 ## History
 
