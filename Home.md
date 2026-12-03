@@ -96,7 +96,7 @@ Welcome to the Traces of the Fallen wiki!
 * [[Dioptra]]
 * [[Telescope]]
 * [[Glass Float]]
-* [[Guardian of the Vessel|Idol Vessel]]
+* [[Guardian of the Vessel]]
 * [[Dreamcatcher]]
 * [[Subtorch]]
 * [[Lamps]]
