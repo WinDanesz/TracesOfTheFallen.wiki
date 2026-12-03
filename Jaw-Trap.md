@@ -1,4 +1,4 @@
-A **Jaw Trap** is a spring-loaded trap that [[Goblin Trappers|Goblin Trapper]] set on the ground while chasing their prey.
+A **Jaw Trap** is a spring-loaded trap that [[Goblin Trappers|Goblin Trapper]] set on the ground while _kiting_ their prey.
 
 ## Obtaining
 
